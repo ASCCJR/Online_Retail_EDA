@@ -1,13 +1,21 @@
 # 🛒 E-commerce Analytics: EDA, Segmentação RFM e Churn
 
 <p align="center">
+  <img src="logo.png" alt="LH Nautical" width="180"/>
+</p>
+
+<p align="center">
+  <strong>Análise exploratória orientada a negócios de um e-commerce internacional (UK), cobrindo desde a inspeção dos dados até recomendações estratégicas com KPIs mensuráveis.</strong>
+</p>
+
+---
+
+
+<p align="center">
   <img src="https://img.shields.io/badge/Python-3.12-blue?logo=python&logoColor=white" alt="Python 3.12"/>
   <img src="https://img.shields.io/badge/Pandas-2.2.2-150458?logo=pandas&logoColor=white" alt="Pandas"/>
   <img src="https://img.shields.io/badge/Seaborn-0.13.2-4C72B0?logo=python&logoColor=white" alt="Seaborn"/>
-  <img src="https://img.shields.io/badge/Status-Concluído-success" alt="Status"/>
 </p>
-
-> Análise exploratória orientada a negócios de um e-commerce internacional (UK), cobrindo desde a inspeção dos dados até recomendações estratégicas com KPIs mensuráveis.
 
 <p align="center">
   <img src="receita_temporal.png" alt="Receita ao longo de 2011" width="800">
