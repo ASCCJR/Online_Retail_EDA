@@ -1,0 +1,80 @@
+{
+  "silver_audit": {
+    "bronze_rows": 541909,
+    "exact_duplicates_removed": 5268,
+    "invalid_desc_or_qty_removed": 1454,
+    "non_positive_price_removed": 1058,
+    "non_product_removed": 3037,
+    "silver_rows": 531092,
+    "silver_with_customer_id": 399576,
+    "silver_without_customer_id": 131516,
+    "silver_cancellations": 8667
+  },
+  "financial_totals_gbp": {
+    "gross_sales": 10245620.87,
+    "cancellations": -475886.16,
+    "net_revenue": 9769734.71,
+    "cancellation_rate_revenue_pct": 4.64
+  },
+  "seasonality_2011_complete_months": {
+    "peak_month": "2011-11",
+    "peak_net_revenue_gbp": 1426746.25,
+    "lowest_month": "2011-04",
+    "lowest_net_revenue_gbp": 482038.72,
+    "highest_mom_month": "2011-05",
+    "highest_mom_growth_pct": 51.64
+  },
+  "rfm_audit": {
+    "customers_with_sales": 4334,
+    "fully_reversed_customers_excluded": 10,
+    "fully_reversed_gross_sales_gbp": 79325.98,
+    "rfm_active_customers": 4324
+  },
+  "rfm_segments": [
+    {
+      "segment": "Campeões",
+      "customers": 1290,
+      "net_revenue": 6197805.93,
+      "customers_pct": 29.83,
+      "revenue_pct": 74.96
+    },
+    {
+      "segment": "Em Risco (Alto Valor)",
+      "customers": 842,
+      "net_revenue": 1272723.87,
+      "customers_pct": 19.47,
+      "revenue_pct": 15.39
+    },
+    {
+      "segment": "Hibernando",
+      "customers": 1300,
+      "net_revenue": 362743.7,
+      "customers_pct": 30.06,
+      "revenue_pct": 4.39
+    },
+    {
+      "segment": "Leais e Promissores",
+      "customers": 550,
+      "net_revenue": 345516.89,
+      "customers_pct": 12.72,
+      "revenue_pct": 4.18
+    },
+    {
+      "segment": "Novos Clientes",
+      "customers": 342,
+      "net_revenue": 89661.93,
+      "customers_pct": 7.91,
+      "revenue_pct": 1.08
+    }
+  ],
+  "same_day_reversals_over_10k_count": 2,
+  "same_day_reversals_over_10k_gbp": 245653.2,
+  "top_market_basket_pair": {
+    "product_a": "JUMBO BAG PINK POLKADOT",
+    "product_b": "JUMBO BAG RED RETROSPOT",
+    "pair_invoices": 513,
+    "support_pct": 3.17,
+    "confidence_a_to_b_pct": 62.94,
+    "lift": 7.24
+  }
+}
